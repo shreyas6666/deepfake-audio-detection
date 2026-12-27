@@ -124,3 +124,12 @@ python train_model.py
 ## License
 
 MIT
+
+## Team Members
+- Shreyas
+- Anush Shettigar
+
+## My Contribution
+- Project documentation and testing
+- Frontend UI review and integration support
+- Dataset preparation and result analysis
